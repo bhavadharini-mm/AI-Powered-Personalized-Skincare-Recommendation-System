@@ -1,0 +1,6 @@
+{
+  "name": "Bhavadharini AI DermaCare",
+  "description": "A premium, AI-powered clinical skincare diagnostics platform with active ingredient mapping, chronobiology routine planners, internal hydration tracking, and clinical database dashboards.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
