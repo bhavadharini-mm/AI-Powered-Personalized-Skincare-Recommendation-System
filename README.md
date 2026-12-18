@@ -1,20 +1,31 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# AI DermaCare – Personalized Skincare Recommendation System
 
-# Run and deploy your AI Studio app
+An AI-powered web application designed to provide personalized skincare suggestions based on individual skin concerns and preferences.
 
-This contains everything you need to run your app locally.
+## 🚀 Live Demo
+[Explore AI DermaCare](https://bhavadharini-ai-dermacare.ai.studio)
 
-View your app in AI Studio: https://ai.studio/apps/b42d6c72-ab0c-408f-b723-626be5404cdb
+## ✨ Key Highlights
+- Personalized skincare suggestions
+- AI-powered recommendation experience
+- User-friendly interface
+- Focus on individual skincare concerns
+- Built using Google AI Studio
 
-## Run Locally
+## 🛠️ Technology
+- Google AI Studio
+- Web Technologies
 
-**Prerequisites:**  Node.js
+## 🎯 Project Objective
 
+To make personalized skincare guidance more accessible through an AI-powered application.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 👩‍💻 Developed By
+
+**Bhavadharini M M**
+
+[GitHub](https://github.com/bhavadharini-mm) | [LinkedIn](https://www.linkedin.com/in/bhavadharini-mm-32023a294/) | [Portfolio](https://bhavadharini-portfolio-nine.vercel.app)
+
+---
+
+*Exploring the possibilities of AI in personalized digital experiences.*
